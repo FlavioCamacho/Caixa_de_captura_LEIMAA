@@ -50,6 +50,8 @@ https://ohwr.org/cern_ohl_s_v2.txt
 Autor
 Flávio Camacho
 
+DOI: https://doi.org/10.5281/zenodo.24655209
+
 Laboratório LEIMAA
 
 Histórico de Versões
